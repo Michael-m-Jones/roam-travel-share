@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michael’s Travel Wishlist — ROAM</title>
+  <meta name="description" content="A read-only view of the places Michael wants to go, ranked by how strongly they’re calling.">
+  <meta property="og:title" content="Michael’s Travel Wishlist — ROAM">
+  <meta property="og:description" content="A read-only view of the places Michael wants to go.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://michael-m-jones.github.io/roam-travel-share/">
+  <meta property="og:image" content="https://michael-m-jones.github.io/roam-travel-share/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://michael-m-jones.github.io/roam-travel-share/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="share-shell">
+    <header class="topbar">
+      <a href="./" class="brand" aria-label="ROAM shared travel list">ROAM<span>●</span></a>
+      <p>Michael’s travel wishlist</p>
+      <span class="read-only">Read only</span>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">A map of future stories</p>
+        <h1>Places Michael<br><em>wants to go.</em></h1>
+      </div>
+      <div class="hero-stat">
+        <strong id="place-count">00</strong>
+        <span>places calling</span>
+        <p>Ranked by pull, shaped by curiosity, and shared with friends.</p>
+      </div>
+    </section>
+
+    <section class="tools" aria-label="Filter the travel list">
+      <div class="filters" id="filters"></div>
+      <label class="search"><span>⌕</span><input id="search" placeholder="Search places or moods" aria-label="Search shared places"></label>
+    </section>
+
+    <section class="place-list" id="place-list" aria-live="polite"></section>
+
+    <footer>
+      <span>SHARED FROM ROAM</span>
+      <p>This is a read-only view. Michael’s private profile, plans, past trips and inspiration stay private.</p>
+      <small>List updated July 28, 2026</small>
+    </footer>
+  </main>
+  <script src="places.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
